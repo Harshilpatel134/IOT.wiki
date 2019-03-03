@@ -17,7 +17,8 @@ in this part we have to create our own node for node-red to perform to different
 ## part 3
 in this part we have to link the arduino to node-red on control the led light.<br>
 for this part we need to install node-red-node-arduino  using this command.<br>
-  npm install node-red-node-arduino <br>
+<br>
+**  npm install node-red-node-arduino** <br>
 after that we have write node function to control three led using node-red.<br>
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE6/Documentations/2.png)
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE6/Documentations/3.png)
