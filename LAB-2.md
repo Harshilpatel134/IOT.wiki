@@ -5,7 +5,7 @@ name: Harshil Patel <br>
 ***
 [Document](https://github.com/Harshilpatel134/IOT/tree/master/LAB/lab2/Document) <br>
 [Scource](https://github.com/Harshilpatel134/IOT/tree/master/LAB/lab2/scource)
-
+[video](https://www.youtube.com/watch?v=mJS_233YKkM)
 ***
 ## objective
 creating an end to end system to get data from different type of sensor and send that data to node-red to visualize data and then pass the data to twitter in form of tweets. <br>
