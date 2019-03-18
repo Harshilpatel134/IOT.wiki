@@ -5,7 +5,7 @@ name: Harshil Patel <br>
 ***
 [Document](https://github.com/Harshilpatel134/IOT/tree/master/ICE/ICE7/Document) <br>
 [Scource](https://github.com/Harshilpatel134/IOT/tree/master/ICE/ICE7/Scource) <br>
-[video](https://www.youtube.com/watch?v=nvgYN69NIl0)
+[video](https://www.youtube.com/watch?v=qJo5AFrWBhU)
 ***
 ## objective
 1) using GOPI pin on Raspberry Pi to blink LED using node-red. <br>
