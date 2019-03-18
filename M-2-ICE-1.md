@@ -14,10 +14,15 @@ in this icp we are setting raspberry pi and connecting raspberry pi with arduino
 3) Connect Raspberry Pi with Arduino and receive message from Arduino
 4) Send tweet from Raspberry Pi
 ## workflow
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/arduino.PNG)
+## blinking led light using rasberry pi 
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/code1.PNG)
+## arduino code to send message to raspberry pi via i2c.
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/arduino.PNG)
+## raspberry pi code to recive message from arduino
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/code2.PNG)
+## raspberry pi code to send tweet to twitter.
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/code3.PNG)
+## tweet output
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/module2/ICE1/document/tweet.PNG)
 ## conclusion
 with the help of this assignment we where able to learn...<br>
