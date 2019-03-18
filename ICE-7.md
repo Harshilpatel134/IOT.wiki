@@ -31,7 +31,7 @@ sending message from node-red to raspberry pi and the sending that message to tw
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/code.PNG)
 ## rasberry pi - tweet
 directly sending message to twitter from node-red running on rasberry pi.
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow4-2.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow4-2.PNG)
 
 ## conclusion
 with the help of this assignment we where able to learn...<br>
