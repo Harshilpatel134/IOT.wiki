@@ -17,18 +17,18 @@ name: Harshil Patel <br>
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/ckt.jpeg)
 ## blinking led
 turn on and off LED light connected with raspberry pi using node-red
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow1.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow1.PNG)
 ## button-LED
 turn on and off LED light connected with raspberry pi using node-red and a pysical buttton
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow2.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow2.PNG)
 ## traffic light
 simulate traffic light using raspberry pi and node-red.
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow3.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow3.PNG)
 ## rasberry pi - tweet
 sending message from node-red to raspberry pi and the sending that message to twiiter using a python script.
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow4-1.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow4-1.PNG)
 ### code tweeting
-![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/code.jpeg)
+![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/code.PNG)
 ## rasberry pi - tweet
 directly sending message to twitter from node-red running on rasberry pi.
 ![](https://github.com/Harshilpatel134/IOT/blob/master/ICE/ICE7/Document/flow4-2.jpeg)
