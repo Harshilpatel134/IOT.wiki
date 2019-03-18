@@ -2,6 +2,8 @@
 ***
 id:7 <br>
 name: Harshil Patel <br>
+id:6 <br>
+name: Mehul Machcha <br>
 ***
 [Document](https://github.com/Harshilpatel134/IOT/tree/master/LAB/lab2/Document) <br>
 [Scource](https://github.com/Harshilpatel134/IOT/tree/master/LAB/lab2/scource) <br>
