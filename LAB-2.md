@@ -13,6 +13,10 @@ creating an end to end system to get data from different type of sensor and send
 2) Create serial-in node to get data from arduino to node-red. <br>
 3) create a function node to parse the serial data coming from arduino and generate charts. <br>
 4) create a tweet node in node-red to pass the data to twitter in form of tweet.
+
+## Approach
+
+For this lab me and Mehul teamed up. We used all the sensors that were previously used in the ICP's. This is Mehul's wiki [link](https://github.com/MehulMachcha/LAB-2/wiki)
 ## CKT diagram
 ![](https://github.com/Harshilpatel134/IOT/blob/master/LAB/lab2/Document/WhatsApp%20Image%202019-03-15%20at%201.27.51%20AM.jpeg)
 ## arduino code
