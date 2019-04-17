@@ -2,7 +2,7 @@
 ***
 id:7 <br>
 name: Harshil Patel <br>
-id: <br>
+id:10 <br>
 name: young <br>
 id:6 <br>
 name: Mehul Machcha <br>
@@ -20,7 +20,7 @@ creating an end to end system to get data from temperature sensor which is conne
 3) create an android app in mit app inventor to retrieve data and control sensor. <br>
 
 
-## Approach
+## Member contribution
 
 all the team member work together to perform this lab. <br>
 this is young wiki [wiki link](https://github.com/MonkeyCanCode/IOT/wiki/Lab-3)<br>
