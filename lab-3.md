@@ -6,11 +6,13 @@ id:10 <br>
 name: young <br>
 id:6 <br>
 name: Mehul Machcha <br>
-
+This is young wiki [wiki link](https://github.com/MonkeyCanCode/IOT/wiki/Lab-3)<br>
+This is Mehul's wiki [wiki link](https://github.com/MehulMachcha/LAB-2/wiki) <br>
 ***
 [Document](https://github.com/Harshilpatel134/IOT/tree/master/LAB/LAB3/Document) <br>
 [Scource](https://github.com/Harshilpatel134/IOT/tree/master/LAB/LAB3/scource) <br>
 [video](https://www.youtube.com/watch?v=6ny4tOGV0jE)
+
 ***
 ## objective
 creating an end to end system to get data from temperature sensor which is connected with arduino (connected with wifi) and controlling it with android app and visualizing data received from sensor. <br>
