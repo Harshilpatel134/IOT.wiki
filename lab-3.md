@@ -32,7 +32,7 @@ this is young wiki [wiki link](https://github.com/MonkeyCanCode/IOT/wiki/Lab-3)<
 ## mit app inventor
 ![](https://github.com/Harshilpatel134/IOT/blob/master/LAB/LAB3/Document/Mit.JPG)
 ## app layout
-https://github.com/Harshilpatel134/IOT/blob/master/LAB/LAB3/Document/MIT%20image.JPG
+![](https://github.com/Harshilpatel134/IOT/blob/master/LAB/LAB3/Document/MIT%20image.JPG)
 ## data on server
 ![](https://github.com/Harshilpatel134/IOT/blob/master/LAB/LAB3/Document/ThingsSpeak%20data.JPG)
 ## conclusion
