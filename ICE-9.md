@@ -5,7 +5,7 @@ name: Harshil Patel <br>
 ***
 [Document](https://github.com/Harshilpatel134/IOT/tree/master/ICE/module2/icp9/document) <br>
 [Scource](https://github.com/Harshilpatel134/IOT/tree/master/ICE/module2/icp9/scource) <br>
-[video](https://www.youtube.com/watch?v=3n20Va7gMgo)
+[video](https://www.youtube.com/watch?v=sFQ_oB2NzL4)
 ***
 ## objective
 For ICE 9, we have to use MIT app inventor to build android app that will connect to arduino using bluetooth .<br>
