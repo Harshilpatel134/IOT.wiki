@@ -16,9 +16,9 @@ Lab 4 is divided into two parts <br>
 2) connecting NAO robot to get temeprature data form temp. sensor which is connected with arduino. <br>
 ## Approaches/Methods
 1) for part one we used speech recoganization and flow block of NAO raobot to create sequence of dialog. <br>
-user can ask NAO temerature of different city.it can then get the temerature details from API and will temp. details<br>
+2)user can ask NAO temerature of different city.it can then get the temerature details from API and will temp. details.<br>
 2)for part two we will upload temp. data to server(Thinkspeek) from temp sensor which is connected to arduino.<br>
-as NAO use inbuilt library we where not able to use https API calls in NAO robot to get data from server so we created a local server on our machine to first get data from thinkspeek and create a flask site using python which will be used by NAO robot to get temp. data.<br>
+3)as NAO use inbuilt library we where not able to use https API calls in NAO robot to get data from server so we created a local server on our machine to first get data from thinkspeek and create a flask site using python which will be used by NAO robot to get temp. data.<br>
 ## Member contribution
 all the team member work together to perform this lab. <br>
 ## CKT diagram
